@@ -15,4 +15,8 @@ cask "uni-planner" do
     "~/Library/Caches/dev.ninone.uniplanner",
     "~/Library/WebKit/dev.ninone.uniplanner",
   ]
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Uni Planner.app"]
+  end
+  uninstall quit: "dev.ninone.uniplanner"
 end
