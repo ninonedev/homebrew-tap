@@ -1,6 +1,6 @@
 cask "uni-planner" do
   version "1.0.3"
-  sha256 :no_check
+  sha256 "81ca7027db9f373beb361737345ec1125bdaf7ddb6f8b58f16e7ff4ee1bffc07"
 
   url "https://github.com/ninonedev/University-Planner/releases/download/v#{version}/Uni-Planner-macOS.tar.gz"
   name "Uni Planner"
