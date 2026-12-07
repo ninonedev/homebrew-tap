@@ -18,4 +18,7 @@ cask "uni-planner" do
   postflight do
     system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Uni Planner.app"]
   end
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Uni Planner.app"]
+  end
 end
